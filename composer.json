@@ -11,14 +11,14 @@
     }
   ],
   "require": {
-    "php": ">=5.6"
+    "php": ">=7.2.5"
   },
   "require-dev": {
     "prestashop/php-dev-tools": "^3.4"
   },
   "config": {
     "platform": {
-      "php": "5.6.0"
+      "php": "7.2.5"
     },
     "preferred-install": "dist",
     "optimize-autoloader": true,
